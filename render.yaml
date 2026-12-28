@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: kavin-r-3d-portfolio
+    runtime: static
+    buildCommand: node build.mjs
+    staticPublishPath: ./public
+    envVars:
+      - key: SKIP_INSTALL_DEPS
+        value: "true"
